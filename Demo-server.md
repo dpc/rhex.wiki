@@ -16,6 +16,12 @@ In case of any troubles, please, please join [rhex gitter channel](https://gitte
 
 Rhex requires 256 colors terminal. Make sure *Connection -> Data -> Terminal details -> Terminal-type string* is `xterm-256color`
 
+By default rhex in putty should look something like this:
+
+![rhex 0.0.3 in putty](http://i.imgur.com/sNWwam0.png)
+
+Changing the font and aliasing settings would make it look even better.
+
 ### OpenSSH
 
 Make sure `echo $TERM` returns `xterm-256color` or something like it. Google "256 color terminal" to get idea about. Seriously, it's 2016 - your terminal should be already configured to support 256 colors.
