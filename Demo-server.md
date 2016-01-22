@@ -26,4 +26,6 @@ Changing the font and aliasing settings would make it look even better.
 
 Make sure `echo $TERM` returns `xterm-256color` or something like it. Google "256 color terminal" to get idea about. Seriously, it's 2016 - your terminal should be already configured to support 256 colors.
 
+Rhex should look something like this:
 
+![rhex v0.0.3 screenshot](http://i.imgur.com/M9fi1ri.png)
