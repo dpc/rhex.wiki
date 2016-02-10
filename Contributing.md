@@ -2,7 +2,7 @@
 
 rhex is looking for contributors.
 
-rhex is a working, simple game, that should be easy to extend and fun to hack on and practice your Rust. I'm very relaxed about the direction of it's development so your can be creating.
+rhex is a working, simple game, that should be easy to extend and fun to hack on and practice your Rust. I'm very relaxed about the direction of it's development so your can be creative.
 
 Rules are:
 
